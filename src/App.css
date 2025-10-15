@@ -1,0 +1,53 @@
+.app {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  margin-top: 50px;
+}
+
+
+.search input[type="text"] {
+  width: 130px;                     
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  -webkit-transition: width 0.4s ease-in-out;
+  transition: width 0.4s ease-in-out; 
+}
+
+
+.search input[type="text"]:focus {
+  width: 200px;                        
+  outline: none;              
+  color: white;
+  border-color: #7d7e81;
+  background-color: rgb(63, 67, 89);              
+}
+
+
+button {
+  padding: 10px;
+  margin-left: 10px;
+  background-color: rgb(63, 67, 89);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  
+}
+
+button:hover {
+  background-color: rgb(11, 142, 11);
+  color: black;
+}
+
+.weather-box {
+  background-color: #f3f3f3;
+  padding: 20px;
+  border-radius: 10px;
+  display: inline-block;
+  margin-top: 20px;
+}
+
+.error {
+  color: red;
+}
